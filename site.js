@@ -1,7 +1,7 @@
 // Coordonnées utilisées par le formulaire. Le numéro figure aussi dans les pages HTML :
 // pour le changer, rechercher 775375418 et 77 537 54 18 (espaces insécables) dans tout le dossier.
 const WHATSAPP = '221775375418';
-const EMAIL = 'contact@terangaproservices.com';
+const EMAIL = 'contact@terangaproserices.com';
 
 // Menu mobile
 const burger = document.querySelector('.burger');
